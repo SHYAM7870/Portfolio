@@ -517,4 +517,169 @@ html:not(.dark) .character-bubble {
     transform-origin: bottom left;
   }
 }
+/* =========================================================
+   QUIGLY LIVE WEBSITE BUTTON
+   Unique Component: quigly-live-btn
+   ========================================================= */
 
+.quigly-live-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  min-height: 48px;
+  padding: 0 20px;
+
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 7px;
+
+  background: rgba(255, 255, 255, 0.75);
+  color: #172033;
+
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+
+  text-decoration: none;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  transition:
+    color 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+}
+
+/* Dark mode */
+.dark .quigly-live-btn {
+  background: rgba(255, 255, 255, 0.025);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+/* Animated cyan background */
+.quigly-live-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(110deg,
+      transparent 20%,
+      rgba(0, 240, 255, 0.08) 45%,
+      rgba(0, 240, 255, 0.18) 50%,
+      rgba(0, 240, 255, 0.08) 55%,
+      transparent 80%);
+
+  transform: translateX(-120%);
+  transition: transform 0.65s ease;
+
+  z-index: -1;
+}
+
+/* Hover */
+.quigly-live-btn:hover {
+  transform: translateY(-2px);
+
+  border-color: rgba(0, 240, 255, 0.55);
+
+  color: #00d9ff;
+
+  box-shadow:
+    0 8px 25px rgba(0, 240, 255, 0.12),
+    inset 0 0 20px rgba(0, 240, 255, 0.03);
+}
+
+.quigly-live-btn:hover::before {
+  transform: translateX(120%);
+}
+
+/* Click effect */
+.quigly-live-btn:active {
+  transform: translateY(0) scale(0.97);
+}
+
+/* Globe icon */
+.quigly-live-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 26px;
+  height: 26px;
+
+  border: 1px solid rgba(0, 240, 255, 0.25);
+  border-radius: 50%;
+
+  color: #00cfff;
+
+  font-size: 11px;
+
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.quigly-live-btn:hover .quigly-live-btn-icon {
+  transform: rotate(360deg);
+
+  border-color: rgba(0, 240, 255, 0.7);
+
+  box-shadow:
+    0 0 12px rgba(0, 240, 255, 0.25);
+}
+
+/* Text */
+.quigly-live-btn-text {
+  position: relative;
+  z-index: 2;
+  white-space: nowrap;
+}
+
+/* External-link arrow */
+.quigly-live-btn-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-left: 2px;
+
+  color: #64748b;
+
+  font-size: 9px;
+
+  transition:
+    transform 0.35s ease,
+    color 0.35s ease;
+}
+
+.quigly-live-btn:hover .quigly-live-btn-arrow {
+  color: #00eaff;
+  transform: translate(2px, -2px);
+}
+
+/* Dark mode arrow */
+.dark .quigly-live-btn-arrow {
+  color: #64748b;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 640px) {
+
+  .quigly-live-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0 18px;
+  }
+
+}
