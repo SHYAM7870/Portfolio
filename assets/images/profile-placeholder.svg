@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Radial Glow -->
+    <radialGradient id="bg-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Glowing Blue Gradient -->
+    <linearGradient id="neon-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+
+    <!-- Glowing Silver Gradient -->
+    <linearGradient id="neon-silver" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f2937" />
+      <stop offset="50%" stop-color="#9ca3af" />
+      <stop offset="100%" stop-color="#f3f4f6" />
+    </linearGradient>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+
+    <!-- Soft Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#070708" rx="20" />
+  <rect width="100%" height="100%" fill="url(#bg-glow)" rx="20" />
+  <rect width="100%" height="100%" fill="url(#grid)" rx="20" />
+
+  <!-- Outer Tech Rings (Animated Feel) -->
+  <circle cx="250" cy="250" r="180" fill="none" stroke="url(#neon-blue)" stroke-width="1" stroke-opacity="0.2" />
+  <circle cx="250" cy="250" r="170" fill="none" stroke="url(#neon-blue)" stroke-width="1.5" stroke-dasharray="10 15 5 15" stroke-opacity="0.4" />
+  <circle cx="250" cy="250" r="150" fill="none" stroke="url(#neon-silver)" stroke-width="0.75" stroke-dasharray="30 10" stroke-opacity="0.3" />
+  <circle cx="250" cy="250" r="130" fill="none" stroke="url(#neon-blue)" stroke-width="2" stroke-dasharray="50 150 10 30" stroke-opacity="0.6" filter="url(#glow)" />
+
+  <!-- Geometric Tech Details -->
+  <g stroke="url(#neon-blue)" stroke-width="0.75" fill="none" opacity="0.5">
+    <line x1="250" y1="20" x2="250" y2="480" stroke-opacity="0.1" />
+    <line x1="20" y1="250" x2="480" y2="250" stroke-opacity="0.1" />
+    <circle cx="250" cy="70" r="4" fill="#00f0ff" />
+    <circle cx="250" cy="430" r="4" fill="#00f0ff" />
+    <circle cx="70" cy="250" r="4" fill="#3b82f6" />
+    <circle cx="430" cy="250" r="4" fill="#3b82f6" />
+  </g>
+
+  <!-- Developer Cyber Silhouette -->
+  <!-- Shoulders -->
+  <path d="M 120 400 C 120 340, 180 320, 250 320 C 320 320, 380 340, 380 400 C 380 440, 340 460, 250 460 C 160 460, 120 440, 120 400 Z" 
+        fill="#0b0f19" stroke="url(#neon-blue)" stroke-width="2.5" stroke-opacity="0.8" filter="url(#glow)" />
+  
+  <!-- Inner cyber patterns on shoulders -->
+  <path d="M 150 375 L 200 350 L 250 360 L 300 350 L 350 375" fill="none" stroke="url(#neon-silver)" stroke-width="1" stroke-opacity="0.4" />
+  
+  <!-- Neck -->
+  <path d="M 220 330 L 220 290 L 280 290 L 280 330 Z" fill="#0d1326" stroke="url(#neon-blue)" stroke-width="1.5" stroke-opacity="0.6" />
+  <line x1="250" y1="290" x2="250" y2="330" stroke="url(#neon-blue)" stroke-width="1" stroke-opacity="0.4" />
+
+  <!-- Head (Abstract Polygon Shape representing Tech/Future) -->
+  <polygon points="250,130 310,180 300,270 250,300 200,270 190,180" 
+           fill="#111827" stroke="url(#neon-blue)" stroke-width="3" filter="url(#glow)" />
+           
+  <!-- Glowing Cyberspace Visor / Glasses -->
+  <polygon points="195,200 305,200 295,225 250,235 205,225" 
+           fill="url(#neon-blue)" opacity="0.85" filter="url(#glow)" />
+  <line x1="190" y1="212" x2="310" y2="212" stroke="#ffffff" stroke-width="1.5" opacity="0.9" />
+
+  <!-- Circuit Trace Lines on Face -->
+  <path d="M 215 250 L 230 265 L 230 280" fill="none" stroke="url(#neon-silver)" stroke-width="1.5" stroke-opacity="0.5" />
+  <circle cx="230" cy="280" r="2.5" fill="#f3f4f6" />
+  
+  <path d="M 285 250 L 270 265 L 270 280" fill="none" stroke="url(#neon-silver)" stroke-width="1.5" stroke-opacity="0.5" />
+  <circle cx="270" cy="280" r="2.5" fill="#f3f4f6" />
+  
+  <!-- Code Symbol Floating Subtly -->
+  <text x="250" y="110" font-family="'Space Grotesk', monospace" font-size="14" font-weight="bold" fill="#00f0ff" text-anchor="middle" letter-spacing="2" opacity="0.7" filter="url(#glow)">&lt;DEV&gt;</text>
+</svg>

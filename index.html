@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shyamsankar Kamila | Premium Full-Stack Web Developer Portfolio</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Personal portfolio of Shyamsankar Kamila, an aspiring Full-Stack Web Developer and BCA student from West Bengal, India. Expertise in PHP, Laravel, MySQL, and JavaScript.">
+  <meta name="keywords" content="Shyamsankar Kamila, Full-Stack Developer, PHP Developer, Laravel Developer, Portfolio, West Bengal, BCA Student, Web Developer India">
+  <meta name="author" content="Shyamsankar Kamila">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shyamsankar Kamila | Premium Full-Stack Web Developer Portfolio">
+  <meta property="og:description" content="Futuristic, premium portfolio showcasing custom Laravel projects, academic qualifications, and modern web engineering skills.">
+  <meta property="og:image" content="assets/images/profile-placeholder.svg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Shyamsankar Kamila | Premium Full-Stack Web Developer">
+  <meta property="twitter:description" content="Futuristic, premium portfolio showcasing custom Laravel projects, academic qualifications, and modern web engineering skills.">
+
+  <!-- FontAwesome Icons & Custom CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            darkBg: '#050506',
+            darkCard: '#0d0d0f',
+            accentBlue: '#00f0ff',
+            accentIndigo: '#3b82f6',
+            accentSilver: '#a3a3a3',
+          },
+          fontFamily: {
+            display: ['Space Grotesk', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 dark:bg-[#050506] text-slate-800 dark:text-gray-200 transition-colors duration-300">
+
+  <!-- --- ANALOG NOISE TEXTURE OVERLAY --- -->
+  <div class="noise-overlay"></div>
+
+  <!-- --- CUSTOM CURSOR (DESKTOP) --- -->
+  <div class="custom-cursor-dot hidden lg:block"></div>
+  <div class="custom-cursor-glow hidden lg:block"></div>
+
+  <!-- --- CINEMATIC SYSTEM PRELOADER --- -->
+  <div id="preloader" class="loader-bg-pattern dark:bg-[#030304] bg-slate-100">
+    <div class="loader-border-glow"></div>
+    <div id="loader-content" class="text-center z-10 flex flex-col items-center">
+      <span class="text-xs uppercase tracking-[0.4em] text-blue-600 dark:text-cyan-400 font-display font-semibold mb-2">Initializing System</span>
+      <h2 class="text-3xl md:text-4xl font-bold font-display tracking-wider text-slate-900 dark:text-white select-none">SHYAMSANKAR KAMILA</h2>
+      <div class="mt-4 flex items-baseline font-display">
+        <span id="loader-percent" class="text-5xl md:text-7xl font-extrabold text-slate-900 dark:text-white">00</span>
+        <span class="text-blue-600 dark:text-cyan-400 text-lg md:text-2xl font-bold ml-1">%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- HEADER / PREMIUM STICKY NAVBAR --- -->
+  <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#home" class="font-display font-bold text-xl tracking-wider text-slate-900 dark:text-white navbar-reveal">
+        SHYAM<span class="text-blue-600 dark:text-cyan-400">SANKAR</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#home" class="nav-link text-sm text-blue-600 dark:text-cyan-400 text-glow font-medium uppercase tracking-widest navbar-reveal transition-colors duration-300">Home</a>
+        <a href="#about" class="nav-link text-sm text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white font-medium uppercase tracking-widest navbar-reveal transition-colors duration-300">About</a>
+        <a href="#skills" class="nav-link text-sm text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white font-medium uppercase tracking-widest navbar-reveal transition-colors duration-300">Skills</a>
+        <a href="#projects" class="nav-link text-sm text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white font-medium uppercase tracking-widest navbar-reveal transition-colors duration-300">Projects</a>
+        <a href="#education" class="nav-link text-sm text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white font-medium uppercase tracking-widest navbar-reveal transition-colors duration-300">Education</a>
+        <a href="#contact" class="nav-link text-sm text-slate-600 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white font-medium uppercase tracking-widest navbar-reveal transition-colors duration-300">Contact</a>
+      </nav>
+
+      <!-- Status Indicator, Theme Switcher & CTA -->
+      <div class="hidden md:flex items-center space-x-4 navbar-reveal">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-200/80 dark:bg-neutral-900/80 border border-slate-300/50 dark:border-neutral-800 flex items-center justify-center text-slate-800 dark:text-cyan-400 hover:text-blue-600 dark:hover:text-white transition-all duration-300 shadow-sm" aria-label="Toggle Theme">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+
+        <div class="flex items-center space-x-2 bg-slate-200/80 dark:bg-neutral-900/80 border border-slate-300/50 dark:border-neutral-800 px-3 py-1.5 rounded-full">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+          </span>
+          <span class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-gray-400">Open to Opportunities</span>
+        </div>
+        <a href="#contact" class="btn-magnetic bg-accent-gradient text-black font-display font-bold text-xs uppercase tracking-wider px-5 py-2.5 rounded-md hover:shadow-[0_0_15px_rgba(0,240,255,0.4)] transition-all duration-300">
+          <span class="btn-magnetic-text">Let's Talk</span>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button & Theme toggler container -->
+      <div class="md:hidden flex items-center space-x-4 navbar-reveal">
+        <button class="theme-toggle-btn w-9 h-9 rounded-full bg-slate-200/80 dark:bg-neutral-900/80 border border-slate-300/50 dark:border-neutral-800 flex items-center justify-center text-slate-800 dark:text-cyan-400 transition-colors duration-300" aria-label="Toggle Theme">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <button id="burger-btn" class="flex flex-col justify-between w-6 h-4 text-slate-900 dark:text-white focus:outline-none z-50">
+          <span class="line w-full h-[1.5px] bg-slate-900 dark:bg-white transition-all duration-300 origin-left"></span>
+          <span class="line w-full h-[1.5px] bg-slate-900 dark:bg-white transition-all duration-300"></span>
+          <span class="line w-full h-[1.5px] bg-slate-900 dark:bg-white transition-all duration-300 origin-left"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Menu -->
+    <div id="mobile-menu" class="hidden absolute top-0 left-0 w-full h-screen bg-slate-50/98 dark:bg-[#050506]/98 backdrop-blur-lg flex flex-col justify-center items-center space-y-8 z-40 border-b border-slate-200 dark:border-white/10 transition-colors duration-300">
+      <a href="#home" class="text-2xl font-display font-semibold uppercase tracking-widest text-blue-600 dark:text-cyan-400 hover:text-slate-950 dark:hover:text-white transition-colors duration-300">Home</a>
+      <a href="#about" class="text-2xl font-display font-semibold uppercase tracking-widest text-slate-600 dark:text-gray-400 hover:text-slate-950 dark:hover:text-white transition-colors duration-300">About</a>
+      <a href="#skills" class="text-2xl font-display font-semibold uppercase tracking-widest text-slate-600 dark:text-gray-400 hover:text-slate-950 dark:hover:text-white transition-colors duration-300">Skills</a>
+      <a href="#projects" class="text-2xl font-display font-semibold uppercase tracking-widest text-slate-600 dark:text-gray-400 hover:text-slate-950 dark:hover:text-white transition-colors duration-300">Projects</a>
+      <a href="#education" class="text-2xl font-display font-semibold uppercase tracking-widest text-slate-600 dark:text-gray-400 hover:text-slate-950 dark:hover:text-white transition-colors duration-300">Education</a>
+      <a href="#contact" class="text-2xl font-display font-semibold uppercase tracking-widest text-slate-600 dark:text-gray-400 hover:text-slate-950 dark:hover:text-white transition-colors duration-300">Contact</a>
+      
+      <div class="flex items-center space-x-2 bg-slate-200 dark:bg-neutral-900 border border-slate-300 dark:border-neutral-800 px-4 py-2 rounded-full mt-4">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+        </span>
+        <span class="text-xs uppercase font-bold tracking-wider text-slate-600 dark:text-gray-400">Open to Opportunities</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- 1. HERO SECTION --- -->
+  <section id="home" class="relative w-full min-h-screen flex items-center justify-center overflow-hidden pt-20">
+    <!-- Warpable Particle Canvas Background -->
+    <div id="hero-canvas-container" class="absolute inset-0 z-0">
+      <canvas id="particles-canvas"></canvas>
+    </div>
+    
+    <!-- Background Fine Grid overlay -->
+    <div class="fine-grid-overlay"></div>
+
+    <!-- Mouse-following flashlight glow overlay -->
+    <div class="radial-flashlight hidden lg:block" style="left: 50%; top: 50%;"></div>
+
+    <!-- Hero Content Container -->
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center z-10 w-full py-12">
+      
+      <!-- Text details column -->
+      <div class="lg:col-span-7 flex flex-col items-start text-left space-y-6">
+        
+        <!-- Subtle badging -->
+        <div class="hero-reveal flex items-center space-x-2 bg-blue-100/50 dark:bg-cyan-950/30 border border-blue-400/20 dark:border-cyan-500/20 px-3 py-1.5 rounded-md">
+          <i class="fa-solid fa-code text-blue-600 dark:text-cyan-400 text-xs"></i>
+          <span class="text-[10px] font-display font-bold tracking-[0.2em] text-blue-600 dark:text-cyan-400 uppercase">System Active • Portfolio 2026</span>
+        </div>
+
+        <!-- Full Name and Title -->
+        <div class="space-y-2">
+          <h1 class="hero-reveal text-4xl sm:text-6xl xl:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-none font-display">
+            SHYAMSANKAR<br>
+            <span class="text-transparent bg-clip-text bg-accent-gradient">KAMILA</span>
+          </h1>
+          <h3 class="hero-reveal text-lg sm:text-xl font-display font-semibold tracking-[0.25em] text-blue-600 dark:text-cyan-400 uppercase mt-2">
+            Full-Stack Web Developer
+          </h3>
+        </div>
+
+        <!-- Short introduction paragraph -->
+        <p class="hero-reveal text-slate-600 dark:text-gray-400 max-w-lg text-sm sm:text-base leading-relaxed font-light">
+          Motivated BCA student passionate about backend development, problem-solving, and building efficient, scalable database-driven web applications.
+        </p>
+
+        <!-- CTA Action Buttons -->
+        <div class="hero-reveal flex flex-wrap gap-4 items-center pt-2">
+          
+          <!-- View work magnetic button -->
+          <a href="#projects" class="btn-magnetic bg-accent-gradient text-black font-display font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-md shadow-[0_4px_20px_rgba(0,240,255,0.2)] hover:shadow-[0_4px_30px_rgba(0,240,255,0.4)] transition-all duration-300 flex items-center">
+            <span class="btn-magnetic-text flex items-center">
+              View My Work <i class="fa-solid fa-arrow-right ml-2 text-[10px]"></i>
+            </span>
+          </a>
+
+          <!-- Connect outlined magnetic button -->
+          <a href="#contact" class="btn-magnetic border border-slate-300 dark:border-white/10 hover:border-blue-500/40 dark:hover:border-cyan-400/40 bg-white/80 dark:bg-white/[0.02] hover:bg-slate-100 dark:hover:bg-cyan-500/[0.03] text-slate-800 dark:text-white font-display font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-md transition-all duration-300 flex items-center">
+            <span class="btn-magnetic-text flex items-center">
+              Let's Connect <i class="fa-regular fa-envelope ml-2"></i>
+            </span>
+          </a>
+        </div>
+
+        <!-- Social Media Integrations -->
+        <div class="hero-reveal flex items-center space-x-6 pt-4 text-slate-500 dark:text-gray-400">
+          <span class="text-xs uppercase tracking-widest text-slate-400 dark:text-neutral-600 font-bold font-display">Profiles //</span>
+          <a href="https://github.com/ShyamsankarKamila" target="_blank" class="btn-magnetic hover:text-slate-900 dark:hover:text-white transition-colors duration-300">
+            <i class="fa-brands fa-github text-xl btn-magnetic-text"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/shyamsankar-kamila-b370153a5" target="_blank" class="btn-magnetic hover:text-slate-900 dark:hover:text-white transition-colors duration-300">
+            <i class="fa-brands fa-linkedin-in text-xl btn-magnetic-text"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Personal Visual / Picture column -->
+      <div class="lg:col-span-5 flex justify-center lg:justify-end hero-reveal">
+        <div class="relative w-72 h-72 sm:w-85 sm:h-85 lg:w-96 lg:h-96">
+          
+          <!-- Outer rotating tech circle dashes -->
+          <div class="absolute inset-0 border border-dashed border-blue-500/10 dark:border-cyan-500/20 rounded-full animate-[spin_40s_linear_infinite] p-3"></div>
+          
+          <!-- Asymmetric morphing profile image frame -->
+          <div class="absolute inset-3 profile-frame">
+            <div class="profile-frame-inner w-full h-full relative group">
+              <!-- Profile photograph loaded inside. Fits in the premium frame. -->
+              <img src="assets/images/profile-placeholder.svg" alt="Shyamsankar Kamila Placeholder" class="w-full h-full object-cover transition-transform duration-700 scale-100 group-hover:scale-105">
+              
+              <!-- Glass shine overlay on hover -->
+              <div class="absolute inset-0 bg-gradient-to-tr from-blue-400/0 via-white/5 to-blue-400/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            </div>
+          </div>
+
+          <!-- Floating Badges on outer edge -->
+          <div class="absolute top-[10%] left-[5%] bg-white/95 dark:bg-neutral-900/90 border border-slate-200 dark:border-white/10 p-2.5 rounded-lg shadow-lg hover:border-blue-500/30 dark:hover:border-cyan-400/30 transition-all duration-300 animate-[bounce_5s_ease-in-out_infinite]">
+            <i class="fa-brands fa-laravel text-red-500 text-2xl"></i>
+          </div>
+          
+          <div class="absolute bottom-[20%] right-[-5%] bg-white/95 dark:bg-neutral-900/90 border border-slate-200 dark:border-white/10 p-2.5 rounded-lg shadow-lg hover:border-blue-500/30 dark:hover:border-cyan-400/30 transition-all duration-300 animate-[bounce_6s_ease-in-out_infinite_1s]">
+            <i class="fa-brands fa-js text-yellow-500 text-2xl"></i>
+          </div>
+
+          <div class="absolute bottom-[-5%] left-[20%] bg-white/95 dark:bg-neutral-900/90 border border-slate-200 dark:border-white/10 p-2.5 rounded-lg shadow-lg hover:border-blue-500/30 dark:hover:border-cyan-400/30 transition-all duration-300 animate-[bounce_4s_ease-in-out_infinite_2s]">
+            <i class="fa-solid fa-database text-blue-500 dark:text-cyan-400 text-xl"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator at Bottom -->
+    <a href="#about" id="scroll-indicator" class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center space-y-1.5 opacity-60 hover:opacity-100 transition-opacity duration-300">
+      <span class="text-[10px] font-display uppercase tracking-[0.3em] text-slate-400 dark:text-neutral-500">Scroll Down</span>
+      <i class="fa-solid fa-chevron-down text-blue-600 dark:text-cyan-400 text-xs"></i>
+    </a>
+  </section>
+
+  <!-- --- 2. ABOUT ME SECTION --- -->
+  <section id="about" class="relative w-full py-24 border-t border-slate-200 dark:border-white/5 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      
+      <!-- Section header -->
+      <div class="section-title-reveal flex flex-col md:flex-row md:items-end justify-between mb-16 space-y-4 md:space-y-0">
+        <div>
+          <span class="text-xs font-display tracking-[0.4em] text-blue-600 dark:text-cyan-400 font-bold uppercase block mb-2">01 // The Persona</span>
+          <h2 class="text-3xl sm:text-5xl font-bold font-display text-slate-900 dark:text-white">ABOUT ME</h2>
+        </div>
+        <p class="text-xs font-mono text-slate-400 dark:text-neutral-600 uppercase tracking-widest">// Aspiring Full-Stack Software Engineer</p>
+      </div>
+
+      <!-- About Editorial Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- editorial text content -->
+        <div class="lg:col-span-7 space-y-8 about-item-reveal">
+          <div class="border-l-2 border-blue-600 dark:border-cyan-400 pl-6 space-y-4">
+            <p class="text-lg sm:text-xl font-display font-medium text-slate-900 dark:text-white leading-relaxed">
+              Motivated Bachelor of Computer Applications (BCA) student skilled in constructing responsive web applications, backend architectures, and database-driven solutions.
+            </p>
+          </div>
+          
+          <div class="space-y-6 text-slate-600 dark:text-gray-400 text-sm sm:text-base leading-relaxed font-light">
+            <p>
+              My coding journey revolves around architecting backend systems with PHP and Laravel, utilizing structured MySQL schemas to manage persistent storage, and rendering beautiful, interactive client applications via JavaScript and Tailwind CSS.
+            </p>
+            <p>
+              Currently expanding my computer science fundamentals through university coursework in Contai, West Bengal, while developing complex full-stack programs. I focus on backend performance, clean API routing, role-based security systems, and AI integration mechanisms that provide modern digital experiences.
+            </p>
+          </div>
+
+          <!-- Code editor mockup representing technical coding habit -->
+          <div class="border border-slate-200 dark:border-white/10 rounded-lg overflow-hidden bg-slate-900 dark:bg-black/40 backdrop-blur-md">
+            <div class="browser-bar px-4 py-3 flex items-center space-x-2">
+              <span class="w-3 h-3 rounded-full dot-red"></span>
+              <span class="w-3 h-3 rounded-full dot-yellow"></span>
+              <span class="w-3 h-3 rounded-full dot-green"></span>
+              <span class="text-[10px] font-mono text-neutral-500 uppercase tracking-wider ml-4">DeveloperProfile.php</span>
+            </div>
+            <div class="p-4 sm:p-6 font-mono text-xs sm:text-sm text-cyan-300 overflow-x-auto whitespace-nowrap leading-relaxed">
+              <div><span class="text-neutral-500">1</span> <span class="text-neutral-400">&lt;?php</span></div>
+              <div><span class="text-neutral-500">2</span> <span class="text-blue-400">class</span> <span class="text-white">Developer</span> <span class="text-neutral-400">{</span></div>
+              <div><span class="text-neutral-500">3</span>   <span class="text-blue-400">public</span> <span class="text-cyan-400">$name</span> = <span class="text-emerald-400">'Shyamsankar Kamila'</span>;</div>
+              <div><span class="text-neutral-500">4</span>   <span class="text-blue-400">public</span> <span class="text-cyan-400">$role</span> = <span class="text-emerald-400">'Full-Stack Web Developer'</span>;</div>
+              <div><span class="text-neutral-500">5</span>   <span class="text-blue-400">public</span> <span class="text-cyan-400">$location</span> = <span class="text-emerald-400">'West Bengal, India'</span>;</div>
+              <div><span class="text-neutral-500">6</span>   <span class="text-blue-400">public</span> <span class="text-cyan-400">$focus</span> = [<span class="text-emerald-400">'Backend API'</span>, <span class="text-emerald-400">'Database Schema'</span>];</div>
+              <div><span class="text-neutral-500">7</span> <span class="text-neutral-400">}</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated cards of statistics -->
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-6 about-item-reveal">
+          
+          <!-- Stat 1: BCA Student -->
+          <div class="premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+            <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+              <i class="fa-solid fa-graduation-cap text-2xl text-blue-600 dark:text-cyan-400/80"></i>
+              <span class="text-[9px] font-mono tracking-wider">ACADEMICS</span>
+            </div>
+            <div>
+              <span class="text-4xl font-display font-extrabold text-slate-900 dark:text-white block">BCA</span>
+              <span class="text-xs text-slate-500 dark:text-neutral-400 mt-2 block font-light">Student at CCLMS (MAKAUT)</span>
+            </div>
+          </div>
+
+          <!-- Stat 2: Full-Stack focus -->
+          <div class="premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+            <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+              <i class="fa-solid fa-layer-group text-2xl text-blue-600 dark:text-cyan-400/80"></i>
+              <span class="text-[9px] font-mono tracking-wider">ENGINEERING</span>
+            </div>
+            <div>
+              <div class="flex items-baseline">
+                <span class="text-4xl font-display font-extrabold text-slate-900 dark:text-white">Full</span>
+                <span class="text-blue-600 dark:text-cyan-400 font-bold ml-1">Stack</span>
+              </div>
+              <span class="text-xs text-slate-500 dark:text-neutral-400 mt-2 block font-light">PHP Laravel & Modern JS Focus</span>
+            </div>
+          </div>
+
+          <!-- Stat 3: Database applications -->
+          <div class="premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+            <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+              <i class="fa-solid fa-database text-2xl text-blue-600 dark:text-cyan-400/80"></i>
+              <span class="text-[9px] font-mono tracking-wider">PERSISTENCE</span>
+            </div>
+            <div>
+              <div class="flex items-baseline">
+                <span class="stat-count text-4xl font-display font-extrabold text-slate-900 dark:text-white" data-value="100" data-decimal="false">0</span>
+                <span class="text-blue-600 dark:text-cyan-400 font-bold ml-0.5">%</span>
+              </div>
+              <span class="text-xs text-slate-500 dark:text-neutral-400 mt-2 block font-light">Database-Driven CRUD focus</span>
+            </div>
+          </div>
+
+          <!-- Stat 4: E-Commerce development -->
+          <div class="premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+            <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+              <i class="fa-solid fa-cart-shopping text-2xl text-blue-600 dark:text-cyan-400/80"></i>
+              <span class="text-[9px] font-mono tracking-wider">COMMERCE</span>
+            </div>
+            <div>
+              <span class="text-4xl font-display font-extrabold text-slate-900 dark:text-white block">Quigly</span>
+              <span class="text-xs text-slate-500 dark:text-neutral-400 mt-2 block font-light">E-Commerce Development</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- 3. TECHNOLOGY STACK SECTION --- -->
+  <section id="skills" class="relative w-full py-24 bg-slate-100/40 dark:bg-black/20 border-t border-slate-200 dark:border-white/5">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      
+      <!-- Section header -->
+      <div class="section-title-reveal flex flex-col md:flex-row md:items-end justify-between mb-16 space-y-4 md:space-y-0">
+        <div>
+          <span class="text-xs font-display tracking-[0.4em] text-blue-600 dark:text-cyan-400 font-bold uppercase block mb-2">02 // The Engine</span>
+          <h2 class="text-3xl sm:text-5xl font-bold font-display text-slate-900 dark:text-white">TECH STACK</h2>
+        </div>
+        <p class="text-xs font-mono text-slate-400 dark:text-neutral-600 uppercase tracking-widest">// Core Stack & Tools From Resume</p>
+      </div>
+
+      <!-- Categories grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+        
+        <!-- Category: Programming -->
+        <div class="tech-category-card border border-slate-200 dark:border-white/10 rounded-lg p-6 bg-white dark:bg-black/40 backdrop-blur-sm flex flex-col space-y-6 shadow-sm">
+          <div class="flex items-center space-x-3 border-b border-slate-100 dark:border-white/10 pb-4">
+            <i class="fa-solid fa-code text-blue-600 dark:text-cyan-400"></i>
+            <h3 class="font-display font-bold text-sm tracking-wider uppercase text-slate-900 dark:text-white">Programming</h3>
+          </div>
+          <div class="grid grid-cols-1 gap-4">
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-js text-yellow-500 text-lg"></i>
+              <span class="text-xs font-semibold">JavaScript</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-python text-blue-400 text-lg"></i>
+              <span class="text-xs font-semibold">Python</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-java text-red-400 text-lg"></i>
+              <span class="text-xs font-semibold">Java</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-solid fa-c text-purple-400 text-lg"></i>
+              <span class="text-xs font-semibold">C Language</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Frontend -->
+        <div class="tech-category-card border border-slate-200 dark:border-white/10 rounded-lg p-6 bg-white dark:bg-black/40 backdrop-blur-sm flex flex-col space-y-6 shadow-sm">
+          <div class="flex items-center space-x-3 border-b border-slate-100 dark:border-white/10 pb-4">
+            <i class="fa-solid fa-palette text-blue-600 dark:text-cyan-400"></i>
+            <h3 class="font-display font-bold text-sm tracking-wider uppercase text-slate-900 dark:text-white">Frontend</h3>
+          </div>
+          <div class="grid grid-cols-1 gap-4">
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-html5 text-orange-500 text-lg"></i>
+              <span class="text-xs font-semibold">HTML5</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-css3-alt text-blue-500 text-lg"></i>
+              <span class="text-xs font-semibold">CSS3</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-bootstrap text-purple-500 text-lg"></i>
+              <span class="text-xs font-semibold">Bootstrap</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <span class="text-blue-600 dark:text-cyan-400 text-lg font-bold">#</span>
+              <span class="text-xs font-semibold">Tailwind CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Backend -->
+        <div class="tech-category-card border border-slate-200 dark:border-white/10 rounded-lg p-6 bg-white dark:bg-black/40 backdrop-blur-sm flex flex-col space-y-6 shadow-sm">
+          <div class="flex items-center space-x-3 border-b border-slate-100 dark:border-white/10 pb-4">
+            <i class="fa-solid fa-gears text-blue-600 dark:text-cyan-400"></i>
+            <h3 class="font-display font-bold text-sm tracking-wider uppercase text-slate-900 dark:text-white">Backend</h3>
+          </div>
+          <div class="grid grid-cols-1 gap-4">
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-php text-indigo-400 text-xl"></i>
+              <span class="text-xs font-semibold">PHP</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-laravel text-red-500 text-lg"></i>
+              <span class="text-xs font-semibold">Laravel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Database -->
+        <div class="tech-category-card border border-slate-200 dark:border-white/10 rounded-lg p-6 bg-white dark:bg-black/40 backdrop-blur-sm flex flex-col space-y-6 shadow-sm">
+          <div class="flex items-center space-x-3 border-b border-slate-100 dark:border-white/10 pb-4">
+            <i class="fa-solid fa-database text-blue-600 dark:text-cyan-400"></i>
+            <h3 class="font-display font-bold text-sm tracking-wider uppercase text-slate-900 dark:text-white">Database</h3>
+          </div>
+          <div class="grid grid-cols-1 gap-4">
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-solid fa-server text-blue-600 dark:text-cyan-400 text-lg"></i>
+              <span class="text-xs font-semibold">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Tools -->
+        <div class="tech-category-card border border-slate-200 dark:border-white/10 rounded-lg p-6 bg-white dark:bg-black/40 backdrop-blur-sm flex flex-col space-y-6 shadow-sm">
+          <div class="flex items-center space-x-3 border-b border-slate-100 dark:border-white/10 pb-4">
+            <i class="fa-solid fa-screwdriver-wrench text-blue-600 dark:text-cyan-400"></i>
+            <h3 class="font-display font-bold text-sm tracking-wider uppercase text-slate-900 dark:text-white">Tools</h3>
+          </div>
+          <div class="grid grid-cols-1 gap-4">
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-git-alt text-orange-600 text-lg"></i>
+              <span class="text-xs font-semibold">Git</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-brands fa-github text-slate-900 dark:text-white text-lg"></i>
+              <span class="text-xs font-semibold">GitHub</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <span class="text-blue-600 dark:text-cyan-400 text-base font-bold font-mono">VS</span>
+              <span class="text-xs font-semibold">VS Code</span>
+            </div>
+            <div class="premium-card p-3 flex items-center space-x-3 bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+              <i class="fa-solid fa-desktop text-neutral-400 text-base"></i>
+              <span class="text-xs font-semibold">XAMPP</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- 4. FEATURED PROJECT SECTION --- -->
+  <section id="projects" class="relative w-full py-24 border-t border-slate-200 dark:border-white/5 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      
+      <!-- Section header -->
+      <div class="section-title-reveal flex flex-col md:flex-row md:items-end justify-between mb-16 space-y-4 md:space-y-0">
+        <div>
+          <span class="text-xs font-display tracking-[0.4em] text-blue-600 dark:text-cyan-400 font-bold uppercase block mb-2">03 // The Centerpiece</span>
+          <h2 class="text-3xl sm:text-5xl font-bold font-display text-slate-900 dark:text-white">FEATURED PROJECT</h2>
+        </div>
+        <p class="text-xs font-mono text-slate-400 dark:text-neutral-600 uppercase tracking-widest">// Centerpiece Engineering Project</p>
+      </div>
+
+      <!-- Large Interactive Project Showcase Block -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20 project-reveal">
+        
+        <!-- Info Column -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="flex items-center space-x-3">
+            <span class="text-xs font-mono text-slate-400 dark:text-neutral-500 uppercase">Featured Application</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-blue-600 dark:text-cyan-400 animate-pulse"></span>
+            <span class="text-[10px] font-display font-bold bg-blue-100/50 dark:bg-cyan-950/40 border border-blue-400/20 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 px-2 py-0.5 rounded uppercase">2026 - Present</span>
+          </div>
+
+          <h3 class="text-3xl sm:text-4xl font-bold font-display text-slate-900 dark:text-white">Quigly — E-commerce Platform</h3>
+
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="text-[9px] font-mono border border-slate-200 dark:border-white/10 px-2.5 py-1 rounded bg-slate-100 dark:bg-white/[0.01] text-slate-700 dark:text-gray-300">Laravel</span>
+            <span class="text-[9px] font-mono border border-slate-200 dark:border-white/10 px-2.5 py-1 rounded bg-slate-100 dark:bg-white/[0.01] text-slate-700 dark:text-gray-300">PHP</span>
+            <span class="text-[9px] font-mono border border-slate-200 dark:border-white/10 px-2.5 py-1 rounded bg-slate-100 dark:bg-white/[0.01] text-slate-700 dark:text-gray-300">MySQL</span>
+            <span class="text-[9px] font-mono border border-slate-200 dark:border-white/10 px-2.5 py-1 rounded bg-slate-100 dark:bg-white/[0.01] text-slate-700 dark:text-gray-300">JavaScript</span>
+            <span class="text-[9px] font-mono border border-slate-200 dark:border-white/10 px-2.5 py-1 rounded bg-slate-100 dark:bg-white/[0.01] text-slate-700 dark:text-gray-300">Bootstrap</span>
+            <span class="text-[9px] font-mono border border-slate-200 dark:border-white/10 px-2.5 py-1 rounded bg-slate-100 dark:bg-white/[0.01] text-slate-700 dark:text-gray-300">HTML5/CSS3</span>
+          </div>
+
+          <p class="text-slate-600 dark:text-gray-400 text-sm sm:text-base leading-relaxed font-light">
+            A modern, production-grade e-commerce engine enabling standard retail client features paired with robust administration modules. Houses granular role verification middleware, order tracking updates, wishlist features, product review tables, and an interactive artificial intelligence assistant chatbot.
+          </p>
+
+          <!-- Buttons to links -->
+          <div class="flex items-center space-x-4 pt-2">
+            <a href="https://github.com/SHYAM7870/E-commerce-Quigly-" target="_blank" class="btn-magnetic border border-slate-300 dark:border-white/10 hover:border-blue-500/40 dark:hover:border-cyan-400/40 bg-white/80 dark:bg-white/[0.02] hover:bg-slate-100 dark:hover:bg-cyan-500/[0.03] text-slate-800 dark:text-white font-display font-bold text-xs uppercase tracking-widest px-6 py-3.5 rounded-md transition-all duration-300 flex items-center">
+              <span class="btn-magnetic-text flex items-center">
+                <i class="fa-brands fa-github mr-2 text-base"></i> View GitHub Repo
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Browser-mockup style preview column -->
+        <div class="lg:col-span-7">
+          <div class="border border-slate-200 dark:border-white/10 rounded-xl overflow-hidden bg-white/80 dark:bg-black/60 shadow-[0_20px_50px_rgba(0,0,0,0.15)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.5)] relative transition-colors duration-300">
+            
+            <!-- Browser header -->
+            <div class="browser-bar px-4 py-3 flex items-center justify-between">
+              <div class="flex items-center space-x-2">
+                <span class="w-3 h-3 rounded-full dot-red"></span>
+                <span class="w-3 h-3 rounded-full dot-yellow"></span>
+                <span class="w-3 h-3 rounded-full dot-green"></span>
+              </div>
+              <div class="bg-slate-200 dark:bg-neutral-900 border border-slate-300/40 dark:border-white/5 rounded px-8 py-0.5 text-[10px] text-slate-500 dark:text-neutral-500 font-mono tracking-wide max-w-xs truncate">
+                https://quigly-ecommerce.local
+              </div>
+              <div class="w-12"></div>
+            </div>
+
+            <!-- Dashboard Mockup Canvas -->
+            <div class="p-4 sm:p-6 bg-slate-50 dark:bg-[#08080a] min-h-[300px] flex flex-col space-y-6 select-none transition-colors duration-300">
+              
+              <!-- Mockup: Top Dashboard Metric bar -->
+              <div class="grid grid-cols-3 gap-3">
+                <div class="bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 p-3 rounded-lg shadow-sm">
+                  <span class="text-[9px] uppercase tracking-wider text-slate-400 dark:text-neutral-500 font-bold">Total Sales</span>
+                  <span class="text-sm font-bold block text-slate-800 dark:text-white mt-1">₹1,48,250</span>
+                </div>
+                <div class="bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 p-3 rounded-lg shadow-sm">
+                  <span class="text-[9px] uppercase tracking-wider text-slate-400 dark:text-neutral-500 font-bold">Products</span>
+                  <span class="text-sm font-bold block text-slate-800 dark:text-white mt-1">84 Active</span>
+                </div>
+                <div class="bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 p-3 rounded-lg shadow-sm">
+                  <span class="text-[9px] uppercase tracking-wider text-slate-400 dark:text-neutral-500 font-bold">Orders</span>
+                  <span class="text-sm font-bold block text-slate-800 dark:text-white mt-1">32 Pending</span>
+                </div>
+              </div>
+
+              <!-- Mockup: Product Grid & Live chat sidebar -->
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-4">
+                
+                <!-- Product grid (8 columns) -->
+                <div class="sm:col-span-8 bg-white dark:bg-white/5 border border-slate-200 dark:border-white/5 p-4 rounded-lg flex flex-col space-y-3 shadow-sm">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600 dark:text-cyan-400">Featured Catalog</span>
+                  <div class="grid grid-cols-2 gap-3">
+                    <div class="bg-slate-50 dark:bg-[#0c0c0f] border border-slate-200/50 dark:border-white/5 p-2 rounded flex flex-col space-y-1.5">
+                      <div class="w-full h-16 bg-slate-200 dark:bg-neutral-800/50 rounded flex items-center justify-center text-slate-400 dark:text-neutral-600"><i class="fa-solid fa-laptop text-xl"></i></div>
+                      <span class="text-[10px] font-bold text-slate-800 dark:text-white truncate">Mech Keyboard</span>
+                      <span class="text-[9px] text-blue-600 dark:text-cyan-400 font-mono">₹4,499</span>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-[#0c0c0f] border border-slate-200/50 dark:border-white/5 p-2 rounded flex flex-col space-y-1.5">
+                      <div class="w-full h-16 bg-slate-200 dark:bg-neutral-800/50 rounded flex items-center justify-center text-slate-400 dark:text-neutral-600"><i class="fa-solid fa-headphones text-xl"></i></div>
+                      <span class="text-[10px] font-bold text-slate-800 dark:text-white truncate">Wireless ANC</span>
+                      <span class="text-[9px] text-blue-600 dark:text-cyan-400 font-mono">₹6,999</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Chatbot Widget (4 columns) -->
+                <div class="sm:col-span-4 bg-blue-100/30 dark:bg-cyan-950/20 border border-blue-200/50 dark:border-cyan-500/20 p-3 rounded-lg flex flex-col h-[154px] justify-between shadow-sm">
+                  <div class="flex items-center space-x-1.5 border-b border-blue-200/30 dark:border-cyan-500/10 pb-1.5">
+                    <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+                    <span class="text-[8px] font-display font-bold uppercase text-blue-600 dark:text-cyan-400">Quigly AI Assistant</span>
+                  </div>
+                  
+                  <div class="flex flex-col space-y-1.5 overflow-y-auto text-[8px] flex-grow py-1">
+                    <div class="bg-slate-200/80 dark:bg-neutral-800/60 p-1.5 rounded self-start max-w-[85%] text-slate-600 dark:text-gray-400 font-light">
+                      Hi, how can I track my last order?
+                    </div>
+                    <div class="bg-blue-600/10 dark:bg-cyan-900/40 border border-blue-500/10 dark:border-cyan-500/10 p-1.5 rounded self-end max-w-[85%] text-blue-600 dark:text-cyan-300 font-light">
+                      Please enter your Order ID below to pull status...
+                    </div>
+                  </div>
+
+                  <div class="bg-white dark:bg-[#0a0a0d] border border-slate-200 dark:border-white/10 rounded px-2 py-1 flex items-center justify-between text-[7px] text-slate-400 dark:text-neutral-500">
+                    <span>Ask something...</span>
+                    <i class="fa-solid fa-paper-plane text-blue-600 dark:text-cyan-400"></i>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- INTERACTIVE SYSTEM ARCHITECTURE MAP -->
+      <div class="border border-slate-200 dark:border-white/5 rounded-xl p-6 sm:p-8 bg-white dark:bg-neutral-900/30 backdrop-blur-md mb-20 project-reveal shadow-sm">
+        <h4 class="text-xl font-display font-bold text-slate-900 dark:text-white mb-2">QUIGLY SYSTEM ARCHITECTURE</h4>
+        <p class="text-xs text-slate-400 dark:text-neutral-500 mb-8 max-w-xl font-light">Hover or click on the architectural blocks below to view granular stack operations, connections, and database synchronization pipelines.</p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- SVG Map Column -->
+          <div class="lg:col-span-6 flex justify-center">
+            <svg viewBox="0 0 500 240" width="100%" height="240" class="max-w-md">
+              <defs>
+                <!-- Line glow filter -->
+                <filter id="path-glow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="3" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Node connections/paths -->
+              <!-- Path 1: Client -> Backend -->
+              <path id="flow-path-1" d="M 130 120 L 250 120" fill="none" stroke="#2563eb" stroke-width="1.5" class="animated-link-path" />
+              <!-- Path 2: Backend -> Database -->
+              <path id="flow-path-2" d="M 370 120 L 410 120" fill="none" stroke="#2563eb" stroke-width="1.5" class="animated-link-path" />
+
+              <!-- Node 1: Frontend Client View (Left) -->
+              <g id="node-frontend" class="node-group">
+                <rect x="10" y="80" width="120" height="80" rx="8" fill="rgba(13, 13, 15, 0.9)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1.5" />
+                <text x="70" y="115" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle">CLIENT / VIEW</text>
+                <text x="70" y="130" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" fill="#a3a3a3" text-anchor="middle">Tailwind & Bootstrap</text>
+                <text x="70" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" fill="#a3a3a3" text-anchor="middle">JS Interactions</text>
+              </g>
+
+              <!-- Node 2: Backend Engine (Center) -->
+              <g id="node-backend" class="node-group">
+                <rect x="250" y="80" width="120" height="80" rx="8" fill="rgba(13, 13, 15, 0.9)" stroke="#2563eb" stroke-width="2.5" style="fill: rgba(37, 99, 235, 0.08);" />
+                <text x="310" y="115" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle">LARAVEL ENGINE</text>
+                <text x="310" y="130" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" fill="#a3a3a3" text-anchor="middle">PHP Routing & Auth</text>
+                <text x="310" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" fill="#a3a3a3" text-anchor="middle">AI Chatbot API Link</text>
+              </g>
+
+              <!-- Node 3: Database Store (Right) -->
+              <g id="node-database" class="node-group">
+                <rect x="410" y="80" width="80" height="80" rx="8" fill="rgba(13, 13, 15, 0.9)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1.5" />
+                <text x="450" y="115" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle">MYSQL STORE</text>
+                <text x="450" y="130" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" fill="#a3a3a3" text-anchor="middle">Relational Schema</text>
+                <text x="450" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" fill="#a3a3a3" text-anchor="middle">Orders & Users</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Dynamic Info Panel Column -->
+          <div class="lg:col-span-6 bg-slate-50 dark:bg-black/40 border border-slate-200 dark:border-white/5 rounded-lg p-5" id="arch-detail-panel" style="transition: all 0.3s ease;">
+            <div class="flex items-center space-x-2 border-b border-slate-200/60 dark:border-white/5 pb-2.5 mb-3">
+              <i class="fa-solid fa-server text-blue-600 dark:text-cyan-400 text-xs"></i>
+              <span id="arch-panel-title" class="font-display font-bold text-sm text-slate-900 dark:text-white tracking-wider">Backend / Application Engine</span>
+            </div>
+            <div id="arch-panel-tech" class="text-[9px] font-mono text-blue-600 dark:text-cyan-400 uppercase tracking-widest mb-3">Laravel Framework • PHP • AI Chatbot API</div>
+            <p id="arch-panel-desc" class="text-slate-600 dark:text-gray-400 text-xs leading-relaxed font-light mb-4">
+              The core business logic runs on the robust PHP Laravel framework. It controls routing, secure authentication, session management, and middleware for role-based permissions (User vs. Admin). Controllers coordinate product catalog manipulation, checkout workflows, return requests, and webhook endpoints for shipping updates. It also embeds an OpenAI/Gemini API integration to power the helpful chatbot.
+            </p>
+            <div id="arch-panel-highlight" class="text-[10px] border-t border-slate-200/60 dark:border-white/5 pt-3 text-blue-600 dark:text-cyan-300 font-mono">
+              Key Features: Secure CSRF/XSS protection, role-based access controllers, email notification triggers, automated return request processing.
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Core Project Feature Grid Cards (Scroll triggered staggered reveal) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+        
+        <!-- Feature 1: Secure Authentication -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-shield-halved text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">SECURITY</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Secure Authentication</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Protects client passwords using bcrypt hashing and secures routing using Laravel guards.</p>
+          </div>
+        </div>
+
+        <!-- Feature 2: Role-Based Access -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-users-gear text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">PERMISSIONS</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Role-Based Access</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Secures administration portals with strict middleware layers for Admins and standard Users.</p>
+          </div>
+        </div>
+
+        <!-- Feature 3: Admin Dashboard -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-chart-line text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">CONTROL</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Admin Dashboard</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Synthesizes sales charts, order tickets, inventory tallies, and system settings in real time.</p>
+          </div>
+        </div>
+
+        <!-- Feature 4: Product Management -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-boxes-stacked text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">CATALOG</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Product Management</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Enables full CRUD capability for inventory, categorizations, image hosting, and pricing logs.</p>
+          </div>
+        </div>
+
+        <!-- Feature 5: Shopping Cart -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-basket-shopping text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">CHECKOUT</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Shopping Cart</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Maintains temporary order states asynchronously using JavaScript and Laravel session drivers.</p>
+          </div>
+        </div>
+
+        <!-- Feature 6: Wishlist -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-heart text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">FAVORITES</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Wishlist Module</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Saves preferred products directly to authenticated user profiles via SQL relations.</p>
+          </div>
+        </div>
+
+        <!-- Feature 7: Product Reviews -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-star-half-stroke text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">FEEDBACK</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Product Reviews</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Computes public rating tallies, review commentary logs, and stars values per item.</p>
+          </div>
+        </div>
+
+        <!-- Feature 8: Order Tracking -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-truck text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">LOGISTICS</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Order Tracking</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Updates transaction stages from Processing to Dispatched and Delivered in real-time.</p>
+          </div>
+        </div>
+
+        <!-- Feature 9: Return & Refund Requests -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-rotate-left text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">SUPPORT</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">Return & Refund</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Monitors return ticket statuses, refund approvals, and restocking counts inside the database.</p>
+          </div>
+        </div>
+
+        <!-- Feature 10: AI-Powered Chatbot -->
+        <div class="feature-card-reveal premium-card p-6 flex flex-col justify-between h-44 bg-white dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-slate-400 dark:text-neutral-500">
+            <i class="fa-solid fa-robot text-blue-600 dark:text-cyan-400/80 text-xl"></i>
+            <span class="text-[8px] font-mono">INTELLIGENCE</span>
+          </div>
+          <div>
+            <h4 class="font-display font-bold text-sm text-slate-900 dark:text-white">AI-Powered Chatbot</h4>
+            <p class="text-[10px] text-slate-500 dark:text-neutral-500 mt-1 font-light leading-relaxed">Answers basic retail queries, tracks order tickets, and resolves returns using dynamic API feeds.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- 5. EDUCATION TIMELINE SECTION --- -->
+  <section id="education" class="relative w-full py-24 bg-slate-100/40 dark:bg-black/20 border-t border-slate-200 dark:border-white/5 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      
+      <!-- Section header -->
+      <div class="section-title-reveal flex flex-col md:flex-row md:items-end justify-between mb-20 space-y-4 md:space-y-0">
+        <div>
+          <span class="text-xs font-display tracking-[0.4em] text-blue-600 dark:text-cyan-400 font-bold uppercase block mb-2">04 // The Milestones</span>
+          <h2 class="text-3xl sm:text-5xl font-bold font-display text-slate-900 dark:text-white">EDUCATION TIMELINE</h2>
+        </div>
+        <p class="text-xs font-mono text-slate-400 dark:text-neutral-600 uppercase tracking-widest">// Academic Landmarks & SGPAs</p>
+      </div>
+
+      <!-- Vertical Timeline wrapper -->
+      <div class="relative max-w-3xl mx-auto mt-12">
+        
+        <!-- Vertical Central Line -->
+        <!-- Track line -->
+        <div class="absolute left-4 sm:left-1/2 transform sm:-translate-x-1/2 top-0 h-full w-[2px] bg-slate-200 dark:bg-white/5"></div>
+        <!-- Scroll-triggered glowing path line -->
+        <div class="absolute left-4 sm:left-1/2 transform sm:-translate-x-1/2 top-0 w-[2px] timeline-line-filled origin-top"></div>
+
+        <!-- Node 1: BCA (Left/Right alternating depending on screen) -->
+        <div class="relative flex flex-col sm:flex-row items-start sm:items-center justify-between mb-16 timeline-card-reveal">
+          <div class="hidden sm:block w-[45%]"></div> <!-- Spacer for desktop -->
+          
+          <!-- Central dot -->
+          <div class="absolute left-4 sm:left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-blue-600 dark:bg-cyan-400 timeline-dot border-4 border-slate-50 dark:border-[#050506] z-10"></div>
+          
+          <!-- Card content -->
+          <div class="w-full sm:w-[45%] pl-10 sm:pl-0 sm:pr-8 text-left sm:text-right">
+            <div class="premium-card p-6 bg-white dark:bg-black/40 border border-slate-200 dark:border-white/10 text-left shadow-sm">
+              <span class="text-[10px] font-display font-bold uppercase text-blue-600 dark:text-cyan-400 tracking-wider">2024 - Present</span>
+              <h3 class="text-lg font-display font-bold text-slate-900 dark:text-white mt-1">Bachelor of Computer Applications (BCA)</h3>
+              <p class="text-xs text-slate-500 dark:text-neutral-400 font-light mt-1.5 leading-relaxed">
+                Contai College of Learning & Management Science (CCLMS)<br>
+                <span class="text-[10px] text-slate-400 dark:text-neutral-500">Affiliated with Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal</span>
+              </p>
+              
+              <!-- Grades layout -->
+              <div class="mt-4 border-t border-slate-100 dark:border-white/5 pt-3">
+                <span class="text-[9px] uppercase tracking-wider text-slate-400 dark:text-neutral-500 font-bold block mb-2">Grade Record //</span>
+                <div class="grid grid-cols-4 gap-2">
+                  <div class="bg-slate-50 dark:bg-neutral-900 border border-slate-200 dark:border-white/5 p-2 rounded text-center">
+                    <span class="text-[8px] text-slate-400 dark:text-neutral-500 uppercase block">SEM 1</span>
+                    <span class="text-xs font-mono font-bold text-blue-600 dark:text-cyan-300">8.18</span>
+                  </div>
+                  <div class="bg-slate-50 dark:bg-neutral-900 border border-slate-200 dark:border-white/5 p-2 rounded text-center">
+                    <span class="text-[8px] text-slate-400 dark:text-neutral-500 uppercase block">SEM 2</span>
+                    <span class="text-xs font-mono font-bold text-blue-600 dark:text-cyan-300">8.23</span>
+                  </div>
+                  <div class="bg-slate-50 dark:bg-neutral-900 border border-slate-200 dark:border-white/5 p-2 rounded text-center">
+                    <span class="text-[8px] text-slate-400 dark:text-neutral-500 uppercase block">SEM 3</span>
+                    <span class="text-xs font-mono font-bold text-blue-600 dark:text-cyan-300">7.70</span>
+                  </div>
+                  <div class="bg-slate-50 dark:bg-neutral-900 border border-slate-200 dark:border-white/5 p-2 rounded text-center">
+                    <span class="text-[8px] text-slate-400 dark:text-neutral-500 uppercase block">SEM 4</span>
+                    <span class="text-xs font-mono font-bold text-blue-600 dark:text-cyan-300">7.90</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Node 2: Higher Secondary (Right) -->
+        <div class="relative flex flex-col sm:flex-row items-start sm:items-center justify-between mb-16 timeline-card-reveal">
+          <!-- Card content -->
+          <div class="w-full sm:w-[45%] pl-10 sm:pl-8 text-left">
+            <div class="premium-card p-6 bg-white dark:bg-black/40 border border-slate-200 dark:border-white/10 text-left shadow-sm">
+              <span class="text-[10px] font-display font-bold uppercase text-blue-600 dark:text-cyan-400 tracking-wider">Completed 2024</span>
+              <h3 class="text-lg font-display font-bold text-slate-900 dark:text-white mt-1">Higher Secondary (WBCHSE)</h3>
+              <p class="text-xs text-slate-500 dark:text-neutral-400 font-light mt-1.5 leading-relaxed">
+                Kishorenagar Sachindra Siksha Sadan
+              </p>
+              <div class="mt-3 flex items-center space-x-2 bg-slate-50 dark:bg-neutral-900 border border-slate-200 dark:border-white/5 px-2.5 py-1.5 rounded w-max">
+                <span class="text-[9px] text-slate-400 dark:text-neutral-500 uppercase font-bold font-mono">Performance //</span>
+                <span class="text-xs font-bold text-blue-600 dark:text-cyan-300 font-mono">83% Aggregate</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Central dot -->
+          <div class="absolute left-4 sm:left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-blue-600 dark:bg-cyan-400 timeline-dot border-4 border-slate-50 dark:border-[#050506] z-10"></div>
+          
+          <div class="hidden sm:block w-[45%]"></div> <!-- Spacer for desktop -->
+        </div>
+
+        <!-- Node 3: Secondary (Left) -->
+        <div class="relative flex flex-col sm:flex-row items-start sm:items-center justify-between timeline-card-reveal">
+          <div class="hidden sm:block w-[45%]"></div> <!-- Spacer for desktop -->
+          
+          <!-- Central dot -->
+          <div class="absolute left-4 sm:left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-blue-600 dark:bg-cyan-400 timeline-dot border-4 border-slate-50 dark:border-[#050506] z-10"></div>
+          
+          <!-- Card content -->
+          <div class="w-full sm:w-[45%] pl-10 sm:pl-0 sm:pr-8 text-left sm:text-right">
+            <div class="premium-card p-6 bg-white dark:bg-black/40 border border-slate-200 dark:border-white/10 text-left shadow-sm">
+              <span class="text-[10px] font-display font-bold uppercase text-blue-600 dark:text-cyan-400 tracking-wider">Completed 2022</span>
+              <h3 class="text-lg font-display font-bold text-slate-900 dark:text-white mt-1">Secondary Schooling (WBBSE)</h3>
+              <p class="text-xs text-slate-500 dark:text-neutral-400 font-light mt-1.5 leading-relaxed">
+                Kishorenagar Sachindra Siksha Sadan
+              </p>
+              <div class="mt-3 flex items-center space-x-2 bg-slate-50 dark:bg-neutral-900 border border-slate-200 dark:border-white/5 px-2.5 py-1.5 rounded w-max text-left">
+                <span class="text-[9px] text-slate-400 dark:text-neutral-500 uppercase font-bold font-mono">Performance //</span>
+                <span class="text-xs font-bold text-blue-600 dark:text-cyan-300 font-mono">59% Aggregate</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- 6. SOFT SKILLS & LANGUAGES SECTION --- -->
+  <section class="relative w-full py-24 border-t border-slate-200 dark:border-white/5 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        
+        <!-- Sub-section: Soft Skills -->
+        <div class="space-y-8">
+          <div>
+            <span class="text-xs font-display tracking-[0.4em] text-blue-600 dark:text-cyan-400 font-bold uppercase block mb-2">05 // Operations</span>
+            <h3 class="text-2xl sm:text-4xl font-bold font-display text-slate-900 dark:text-white">SOFT SKILLS</h3>
+            <p class="text-xs text-slate-400 dark:text-neutral-500 mt-1 font-light">Minimalist overview of professional behavior vectors.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="mini-card-reveal border border-slate-200 dark:border-white/10 rounded-lg p-4 bg-white dark:bg-black/40 flex items-center justify-between shadow-sm">
+              <span class="text-xs font-bold font-display tracking-wider text-slate-800 dark:text-white">Problem Solving</span>
+              <i class="fa-solid fa-puzzle-piece text-blue-600 dark:text-cyan-400"></i>
+            </div>
+            <div class="mini-card-reveal border border-slate-200 dark:border-white/10 rounded-lg p-4 bg-white dark:bg-black/40 flex items-center justify-between shadow-sm">
+              <span class="text-xs font-bold font-display tracking-wider text-slate-800 dark:text-white">Team Collaboration</span>
+              <i class="fa-solid fa-people-group text-blue-600 dark:text-cyan-400"></i>
+            </div>
+            <div class="mini-card-reveal border border-slate-200 dark:border-white/10 rounded-lg p-4 bg-white dark:bg-black/40 flex items-center justify-between shadow-sm">
+              <span class="text-xs font-bold font-display tracking-wider text-slate-800 dark:text-white">Communication</span>
+              <i class="fa-regular fa-comment-dots text-blue-600 dark:text-cyan-400"></i>
+            </div>
+            <div class="mini-card-reveal border border-slate-200 dark:border-white/10 rounded-lg p-4 bg-white dark:bg-black/40 flex items-center justify-between shadow-sm">
+              <span class="text-xs font-bold font-display tracking-wider text-slate-800 dark:text-white">Time Management</span>
+              <i class="fa-regular fa-clock text-blue-600 dark:text-cyan-400"></i>
+            </div>
+            <div class="mini-card-reveal border border-slate-200 dark:border-white/10 rounded-lg p-4 bg-white dark:bg-black/40 flex items-center justify-between sm:col-span-2 shadow-sm">
+              <span class="text-xs font-bold font-display tracking-wider text-slate-800 dark:text-white">Adaptability & Agility</span>
+              <i class="fa-solid fa-person-running text-blue-600 dark:text-cyan-400"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sub-section: Languages -->
+        <div class="space-y-8">
+          <div>
+            <span class="text-xs font-display tracking-[0.4em] text-blue-600 dark:text-cyan-400 font-bold uppercase block mb-2">06 // Communication</span>
+            <h3 class="text-2xl sm:text-4xl font-bold font-display text-slate-900 dark:text-white">LANGUAGES</h3>
+            <p class="text-xs text-slate-400 dark:text-neutral-500 mt-1 font-light">Spoken and written language capability metrics.</p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-4">
+            
+            <!-- Lang 1: English -->
+            <div class="mini-card-reveal premium-card p-5 flex items-center justify-between bg-white dark:bg-black/40 border border-slate-200 dark:border-white/10 shadow-sm">
+              <div>
+                <span class="text-sm font-bold text-slate-900 dark:text-white">English</span>
+                <span class="text-[9px] block text-slate-500 dark:text-neutral-500 font-light mt-0.5">Primary Professional Language</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <span class="text-[9px] font-mono border border-blue-500/20 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 bg-blue-50 dark:bg-cyan-950/30 px-2 py-0.5 rounded">Read</span>
+                <span class="text-[9px] font-mono border border-blue-500/20 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 bg-blue-50 dark:bg-cyan-950/30 px-2 py-0.5 rounded">Speak</span>
+                <span class="text-[9px] font-mono border border-blue-500/20 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 bg-blue-50 dark:bg-cyan-950/30 px-2 py-0.5 rounded">Write</span>
+              </div>
+            </div>
+
+            <!-- Lang 2: Bengali -->
+            <!-- <div class="mini-card-reveal premium-card p-5 flex items-center justify-between bg-white dark:bg-black/40 border border-slate-200 dark:border-white/10 shadow-sm">
+              <div>
+                <span class="text-sm font-bold text-slate-900 dark:text-white">Bengali</span>
+                <span class="text-[9px] block text-slate-500 dark:text-neutral-500 font-light mt-0.5">Native / Mother Tongue</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <span class="text-[9px] font-mono border border-blue-500/20 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 bg-blue-50 dark:bg-cyan-950/30 px-2 py-0.5 rounded">Read</span>
+                <span class="text-[9px] font-mono border border-blue-500/20 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 bg-blue-50 dark:bg-cyan-950/30 px-2 py-0.5 rounded">Speak</span>
+                <span class="text-[9px] font-mono border border-blue-500/20 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 bg-blue-50 dark:bg-cyan-950/30 px-2 py-0.5 rounded">Write</span>
+              </div>
+            </div> -->
+
+            <!-- Lang 3: Hindi -->
+            <div class="mini-card-reveal premium-card p-5 flex items-center justify-between bg-white dark:bg-black/40 border border-slate-200 dark:border-white/10 shadow-sm">
+              <div>
+                <span class="text-sm font-bold text-slate-900 dark:text-white">Hindi</span>
+                <span class="text-[9px] block text-slate-500 dark:text-neutral-500 font-light mt-0.5">National Conversational Language</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <span class="text-[9px] font-mono border border-slate-200 dark:border-neutral-800 text-slate-400 dark:text-neutral-400 bg-slate-50 dark:bg-neutral-900/50 px-2 py-0.5 rounded">Read</span>
+                <span class="text-[9px] font-mono border border-blue-500/20 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 bg-blue-50 dark:bg-cyan-950/30 px-2 py-0.5 rounded">Speak</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- 7. CONTACT & INTAKE SECTION --- -->
+  <section id="contact" class="relative w-full py-24 border-t border-slate-200 dark:border-white/5 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      
+      <!-- Section header -->
+      <div class="section-title-reveal flex flex-col md:flex-row md:items-end justify-between mb-16 space-y-4 md:space-y-0">
+        <div>
+          <span class="text-xs font-display tracking-[0.4em] text-blue-600 dark:text-cyan-400 font-bold uppercase block mb-2">07 // Intake Terminal</span>
+          <h2 class="text-3xl sm:text-5xl font-bold font-display text-slate-900 dark:text-white">LET'S BUILD SOMETHING</h2>
+        </div>
+        <p class="text-xs font-mono text-slate-400 dark:text-neutral-600 uppercase tracking-widest">// Reachable 24/7</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Info Column -->
+        <div class="lg:col-span-5 space-y-8 about-item-reveal">
+          <div class="space-y-4">
+            <h3 class="text-2xl font-bold font-display text-slate-900 dark:text-white">Have an idea? Let's build it.</h3>
+            <p class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed font-light">
+              Whether it's a dynamic web application, customized e-commerce platform, or a brand new interactive digital experience, feel free to reach out. I am open to queries, development contracts, and student internship opportunities.
+            </p>
+          </div>
+
+          <!-- Contact items details -->
+          <div class="grid grid-cols-1 gap-6">
+            
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded border border-slate-200 dark:border-white/10 flex items-center justify-center text-blue-600 dark:text-cyan-400 bg-white dark:bg-white/[0.01] shadow-sm">
+                <i class="fa-regular fa-envelope text-base"></i>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-wider text-slate-400 dark:text-neutral-500 font-bold font-mono">Email Address //</span>
+                <a href="mailto:kamilashyamsankar@gmail.com" class="text-sm font-semibold text-slate-855 dark:text-white block hover:text-blue-600 dark:hover:text-cyan-400 transition-colors duration-300">kamilashyamsankar@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded border border-slate-200 dark:border-white/10 flex items-center justify-center text-blue-600 dark:text-cyan-400 bg-white dark:bg-white/[0.01] shadow-sm">
+                <i class="fa-solid fa-phone text-base"></i>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-wider text-slate-400 dark:text-neutral-500 font-bold font-mono">Telephone Number //</span>
+                <a href="tel:+917863911670" class="text-sm font-semibold text-slate-855 dark:text-white block hover:text-blue-600 dark:hover:text-cyan-400 transition-colors duration-300">+91 7863911670</a>
+              </div>
+            </div>
+
+            <div class="flex items-start space-x-4">
+              <div class="w-10 h-10 rounded border border-slate-200 dark:border-white/10 flex items-center justify-center text-blue-600 dark:text-cyan-400 bg-white dark:bg-white/[0.01] shadow-sm">
+                <i class="fa-solid fa-location-dot text-base"></i>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-wider text-slate-400 dark:text-neutral-500 font-bold font-mono">Geo Location //</span>
+                <span class="text-sm font-semibold text-slate-855 dark:text-white block">Contai, Purba Medinipur, West Bengal, India</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Quick links buttons -->
+          <div class="flex items-center space-x-4 pt-4 border-t border-slate-200 dark:border-white/5">
+            <a href="https://github.com/ShyamsankarKamila" target="_blank" class="btn-magnetic w-10 h-10 rounded border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-500 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white hover:border-blue-500/40 dark:hover:border-cyan-400/40 bg-white dark:bg-white/[0.01] transition-all duration-300 shadow-sm">
+              <i class="fa-brands fa-github text-lg btn-magnetic-text"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/shyamsankar-kamila-b370153a5" target="_blank" class="btn-magnetic w-10 h-10 rounded border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-500 hover:text-slate-900 dark:text-gray-400 dark:hover:text-white hover:border-blue-500/40 dark:hover:border-cyan-400/40 bg-white dark:bg-white/[0.01] transition-all duration-300 shadow-sm">
+              <i class="fa-brands fa-linkedin-in text-lg btn-magnetic-text"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div class="lg:col-span-7 about-item-reveal">
+          <div class="border border-slate-200 dark:border-white/10 rounded-xl p-6 sm:p-8 bg-white dark:bg-black/40 backdrop-blur-md shadow-sm">
+            
+            <form id="contact-form" class="space-y-6">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Field: Name -->
+                <div class="space-y-2">
+                  <label for="form-name" class="text-[10px] font-display font-bold uppercase tracking-wider text-slate-400 dark:text-neutral-400 block">Your Name</label>
+                  <input type="text" id="form-name" placeholder="John Doe" class="w-full bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10 rounded px-4 py-3.5 text-sm text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-neutral-600 transition-colors duration-300">
+                </div>
+
+                <!-- Field: Email -->
+                <div class="space-y-2">
+                  <label for="form-email" class="text-[10px] font-display font-bold uppercase tracking-wider text-slate-400 dark:text-neutral-400 block">Email Address</label>
+                  <input type="email" id="form-email" placeholder="john@example.com" class="w-full bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10 rounded px-4 py-3.5 text-sm text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-neutral-600 transition-colors duration-300">
+                </div>
+              </div>
+
+              <!-- Field: Subject -->
+              <div class="space-y-2">
+                <label for="form-subject" class="text-[10px] font-display font-bold uppercase tracking-wider text-slate-400 dark:text-neutral-400 block">Message Subject</label>
+                <input type="text" id="form-subject" placeholder="Project collaboration..." class="w-full bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10 rounded px-4 py-3.5 text-sm text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-neutral-600 transition-colors duration-300">
+              </div>
+
+              <!-- Field: Message -->
+              <div class="space-y-2">
+                <label for="form-message" class="text-[10px] font-display font-bold uppercase tracking-wider text-slate-400 dark:text-neutral-400 block">Your Message</label>
+                <textarea id="form-message" rows="5" placeholder="Hi, let's collaborate on an e-commerce platform..." class="w-full bg-slate-50 dark:bg-[#0a0a0c] border border-slate-200 dark:border-white/10 rounded px-4 py-3.5 text-sm text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-neutral-600 transition-colors duration-300 resize-none"></textarea>
+              </div>
+
+              <!-- Alert Panel (Hidden by default, triggered by JS validation) -->
+              <div id="form-alert" class="hidden"></div>
+
+              <!-- Submit button -->
+              <button type="submit" class="btn-magnetic bg-accent-gradient text-black font-display font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-md shadow-[0_4px_20px_rgba(0,240,255,0.2)] hover:shadow-[0_4px_30px_rgba(0,240,255,0.4)] transition-all duration-300 flex items-center justify-center w-full sm:w-auto">
+                <span class="btn-magnetic-text flex items-center justify-center">
+                  <span id="submit-btn-text">Send Message</span>
+                  <i id="submit-btn-icon" class="fa-solid fa-paper-plane ml-2"></i>
+                </span>
+              </button>
+
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="relative w-full py-12 border-t border-slate-200 dark:border-white/5 bg-slate-100 dark:bg-[#030304] transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between space-y-6 md:space-y-0">
+      
+      <!-- Left Copyright / Brand details -->
+      <div class="text-center md:text-left space-y-2">
+        <h4 class="font-display font-bold text-slate-900 dark:text-white tracking-wider">SHYAMSANKAR KAMILA</h4>
+        <p class="text-[10px] text-slate-400 dark:text-neutral-500 uppercase tracking-widest">Full-Stack Web Developer • © 2026. All rights reserved.</p>
+      </div>
+
+      <!-- Center Links profiles -->
+      <div class="flex items-center space-x-6 text-sm text-slate-400 dark:text-neutral-500 font-display">
+        <a href="https://github.com/ShyamsankarKamila" target="_blank" class="hover:text-slate-900 dark:hover:text-white transition-colors duration-300">GitHub</a>
+        <a href="https://www.linkedin.com/in/shyamsankar-kamila-b370153a5" target="_blank" class="hover:text-slate-900 dark:hover:text-white transition-colors duration-300">LinkedIn</a>
+        <a href="mailto:kamilashyamsankar@gmail.com" class="hover:text-slate-900 dark:hover:text-white transition-colors duration-300">Email</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- --- FLOATING INTERACTIVE ANIMATED CHARACTER --- -->
+  <div class="character-container group">
+    <!-- Speech bubble -->
+    <div class="character-bubble" id="char-speech-bubble">
+      <span id="char-bubble-text">Let's build something!</span>
+    </div>
+    
+    <!-- SVG Character Robot -->
+    <svg class="character-body" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Head / Screen -->
+      <rect x="10" y="15" width="40" height="30" rx="8" fill="#1e293b" stroke="#00f0ff" stroke-width="2" />
+      <rect class="dark:block hidden" x="12" y="17" width="36" height="26" rx="6" fill="#0f172a" />
+      <rect class="dark:hidden block" x="12" y="17" width="36" height="26" rx="6" fill="#f1f5f9" />
+      
+      <!-- Eyes (Glowing Cyan / Dark Blue) -->
+      <circle class="char-eye" cx="22" cy="30" r="3" fill="#00f0ff" />
+      <circle class="char-eye" cx="38" cy="30" r="3" fill="#00f0ff" />
+      
+      <!-- Antennas -->
+      <line x1="30" y1="15" x2="30" y2="7" stroke="#00f0ff" stroke-width="2" />
+      <circle cx="30" cy="5" r="2.5" fill="#3b82f6" />
+      
+      <!-- Bobbing Neck -->
+      <rect x="26" y="45" width="8" height="6" rx="2" fill="#475569" />
+      
+      <!-- Waving Arm (Left) -->
+      <path class="char-arm" d="M 8 25 C 2 25, 2 35, 6 35" stroke="#3b82f6" stroke-width="3" stroke-linecap="round" />
+      
+      <!-- Fixed Arm (Right) -->
+      <path d="M 52 25 C 58 25, 58 35, 54 35" stroke="#475569" stroke-width="3" stroke-linecap="round" />
+      
+      <!-- Logo Code Symbol inside visor screen -->
+      <path d="M 27 23 L 25 25 L 27 27" stroke="#00f0ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" />
+      <path d="M 33 23 L 35 25 L 33 27" stroke="#00f0ff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" />
+    </svg>
+  </div>
+
+  <!-- Floating back-to-top button (GSAP controlled scale/fade) -->
+  <button id="back-to-top" class="fixed bottom-6 right-6 w-12 h-12 rounded bg-slate-200/50 dark:bg-cyan-950/40 hover:bg-slate-300 dark:hover:bg-cyan-500/20 border border-slate-300 dark:border-cyan-500/20 text-blue-600 dark:text-cyan-400 flex items-center justify-center focus:outline-none z-50 opacity-0 scale-75 pointer-events-none transition-all duration-300 shadow-lg">
+    <i class="fa-solid fa-arrow-up text-base"></i>
+  </button>
+
+  <!-- Load GSAP Core & ScrollTrigger from Cloudflare CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Main scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/architecture-map.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
